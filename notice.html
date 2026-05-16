@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Condolence Notice - Bereavement Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .notice-header { background-color: var(--surface-color); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); margin-bottom: 1.5rem; display: flex; gap: 2rem; align-items: flex-start; }
+        .employee-badge { background-color: var(--background-color); padding: 1rem; border-radius: var(--border-radius); border: 1px solid var(--border-color); width: 250px; text-align: center; }
+        .tabs { display: flex; border-bottom: 1px solid var(--border-color); margin-bottom: 1.5rem; }
+        .tab-btn { padding: 1rem 1.5rem; border: none; background: none; cursor: pointer; font-weight: 500; color: var(--text-secondary); border-bottom: 3px solid transparent; }
+        .tab-btn.active { color: var(--primary-color); border-bottom-color: var(--primary-color); }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .message-card { background: var(--surface-color); padding: 1.5rem; border-radius: var(--border-radius); border: 1px solid var(--border-color); margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <!-- Sidebar content (same as dashboard) -->
+        <div class="sidebar-header">
+            <i class="fa-solid fa-hands-holding-circle fa-2x"></i>
+            <h2>Welfare Portal</h2>
+        </div>
+        <div class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="notice.html" class="nav-item active"><i class="fa-solid fa-users"></i> Notices</a>
+            <a href="contributions.html" class="nav-item"><i class="fa-solid fa-hand-holding-heart"></i> Contributions</a>
+            <a href="approvals.html" class="nav-item"><i class="fa-solid fa-check-to-slot"></i> Approvals</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <a href="dashboard.html" style="display: inline-block; margin-bottom: 1rem; font-size: 0.9rem;"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+        
+        <div class="notice-header">
+            <div class="employee-badge">
+                <div class="avatar" style="width: 80px; height: 80px; font-size: 2rem; margin: 0 auto 1rem auto; background-color: #6c757d;">MS</div>
+                <h3 style="margin: 0;">Michael Smith</h3>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 10px;">Senior Analyst</p>
+                <span class="status" style="background-color: var(--primary-light); color: var(--primary-dark); display: inline-block;"><i class="fa-solid fa-building"></i> Finance Dept</span>
+            </div>
+            
+            <div style="flex-grow: 1;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                    <div>
+                        <h1 style="margin: 0 0 5px 0;">Loss of Father</h1>
+                        <p style="color: var(--text-secondary); margin: 0 0 15px 0;">Late Mr. Robert Smith</p>
+                    </div>
+                    <span class="status status-approved">Published internally</span>
+                </div>
+                
+                <p style="line-height: 1.8;">It is with deep sorrow that we announce the passing of Mr. Robert Smith, father of our colleague Michael Smith (Finance Department). Mr. Smith passed away peacefully on Sunday after a brief illness. Our thoughts and prayers are with Michael and his family during this difficult time.</p>
+                
+                <div style="margin-top: 20px; display: flex; gap: 10px;">
+                    <button class="btn btn-primary" onclick="document.querySelector('[data-target=\'messages\']').click(); document.getElementById('condolence-text').focus();"><i class="fa-solid fa-pen"></i> Write Condolence</button>
+                    <a href="contributions.html" class="btn btn-outline"><i class="fa-solid fa-hand-holding-heart"></i> Make Contribution</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-target="details">Arrangements</button>
+            <button class="tab-btn" data-target="messages">Condolence Messages (12)</button>
+            <button class="tab-btn" data-target="welfare">Welfare Info</button>
+        </div>
+
+        <div id="details" class="tab-content active">
+            <div class="card">
+                <h3><i class="fa-solid fa-church" style="color: var(--primary-color); margin-right: 10px;"></i> Funeral Arrangements</h3>
+                <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                        <td style="padding: 15px 0; font-weight: 500; width: 200px;">Date & Time</td>
+                        <td style="padding: 15px 0;">Friday, 20th May 2026, 10:00 AM</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--border-color);">
+                        <td style="padding: 15px 0; font-weight: 500;">Location</td>
+                        <td style="padding: 15px 0;">St. Jude Memorial Church, 123 Peace Avenue, Cityville</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px 0; font-weight: 500;">Dress Code</td>
+                        <td style="padding: 15px 0;">Dark colors (Corporate standard applies if attending during work hours)</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div id="messages" class="tab-content">
+            <div class="card">
+                <h3 style="margin-bottom: 15px;">Post a Message</h3>
+                <form id="condolence-form">
+                    <textarea id="condolence-text" rows="4" style="width: 100%; padding: 15px; border: 1px solid var(--border-color); border-radius: var(--border-radius); font-family: inherit; margin-bottom: 10px;" placeholder="Write a supportive message to Michael and his family..."></textarea>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);"><i class="fa-solid fa-shield-halved"></i> Moderated internally (BR-011)</span>
+                        <button type="submit" class="btn btn-primary">Post Message</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="message-card">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div class="avatar" style="width: 30px; height: 30px; font-size: 0.8rem;">AK</div>
+                        <span style="font-weight: 600;">Amanda Klein <span style="font-weight: 400; color: var(--text-secondary); font-size: 0.85rem;">(HR)</span></span>
+                    </div>
+                    <span style="font-size: 0.8rem; color: var(--text-secondary);">2 hours ago</span>
+                </div>
+                <p style="color: var(--text-primary);">Deepest condolences to you and your family, Michael. We are all here to support you in whatever way you need.</p>
+            </div>
+        </div>
+
+        <div id="welfare" class="tab-content">
+            <div class="card">
+                <h3>Welfare & Contributions</h3>
+                <p style="margin: 15px 0; color: var(--text-secondary);">In accordance with company policy, a voluntary contribution campaign has been initiated to support the family.</p>
+                <div style="background-color: var(--primary-light); padding: 1.5rem; border-radius: var(--border-radius); display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h4 style="color: var(--primary-dark); margin: 0 0 5px 0;">Current Total: $850.00</h4>
+                        <p style="font-size: 0.85rem; margin: 0; color: var(--text-secondary);">Goal: $2,000.00 | Closing in 3 days</p>
+                    </div>
+                    <a href="contributions.html" class="btn btn-primary">Contribute Now</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

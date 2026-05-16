@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorials - Bereavement Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .memorial-card { background: var(--surface-color); padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); text-align: center; border-top: 4px solid var(--accent-color); }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <!-- Sidebar content -->
+        <div class="sidebar-header">
+            <i class="fa-solid fa-hands-holding-circle fa-2x"></i>
+            <h2>Welfare Portal</h2>
+        </div>
+        <div class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="memorials.html" class="nav-item active"><i class="fa-solid fa-dove"></i> Memorials</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <h1 style="margin-bottom: 0.5rem;">Ongoing Memorials & Anniversaries</h1>
+        <p style="color: var(--text-secondary); margin-bottom: 2rem;">A space to remember and honor those we've lost, and support colleagues on difficult anniversaries.</p>
+
+        <div class="dashboard-grid">
+            <div class="memorial-card">
+                <i class="fa-solid fa-candle-holder fa-3x" style="color: var(--accent-color); margin-bottom: 1rem;"></i>
+                <h3 style="margin-bottom: 0.5rem;">1-Year Anniversary</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem;">Today marks one year since the passing of Sarah Jenkins's spouse.</p>
+                <p style="font-size: 0.9rem; line-height: 1.6;">Our thoughts are with Sarah today. Colleagues are welcome to leave a note of support on her memorial page.</p>
+                <button class="btn btn-outline" style="margin-top: 1.5rem;">Leave a Note</button>
+            </div>
+            
+            <div class="card" style="background-color: var(--primary-light);">
+                <h3 style="color: var(--primary-dark);"><i class="fa-solid fa-circle-info"></i> About this section</h3>
+                <p style="font-size: 0.9rem; margin-top: 10px;">Enterprise Rule (BR-032): The system automatically generates a reminder 11 months after a recorded loss, allowing HR to publish these supportive anniversary posts.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

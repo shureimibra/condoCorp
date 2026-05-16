@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Bereavement Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .profile-header { background: linear-gradient(135deg, var(--primary-light) 0%, var(--surface-color) 100%); padding: 3rem; border-radius: var(--border-radius); box-shadow: var(--shadow-sm); display: flex; align-items: center; gap: 2rem; margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <!-- Sidebar content -->
+        <div class="sidebar-header">
+            <i class="fa-solid fa-hands-holding-circle fa-2x"></i>
+            <h2>Welfare Portal</h2>
+        </div>
+        <div class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="profile.html" class="nav-item active"><i class="fa-solid fa-user"></i> My Profile</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="profile-header">
+            <div class="avatar" style="width: 100px; height: 100px; font-size: 2.5rem;">JD</div>
+            <div>
+                <h1 style="margin: 0 0 5px 0;">Jane Doe</h1>
+                <p style="color: var(--text-secondary); margin: 0 0 10px 0;"><i class="fa-solid fa-briefcase"></i> IT Support Specialist • ICT Department</p>
+                <span class="status status-approved">Active Directory Synced</span>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card">
+                <div class="card-header">
+                    <h3>My Interactions (Audit Trailed)</h3>
+                </div>
+                <div style="padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                    <p style="margin: 0; font-weight: 500;">Posted Condolence Message</p>
+                    <p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary);">For Michael Smith (Finance) • 2 days ago</p>
+                </div>
+                <div style="padding: 1rem 0;">
+                    <p style="margin: 0; font-weight: 500;">Welfare Contribution Initiated</p>
+                    <p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary);">$100.00 • For Michael Smith (Finance) • Yesterday</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>Privacy & Preferences</h3>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem;">
+                        <input type="checkbox" checked>
+                        Receive email alerts for my department
+                    </label>
+                </div>
+                <div style="margin-bottom: 15px;">
+                    <label style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem;">
+                        <input type="checkbox">
+                        Receive company-wide broadcast emails
+                    </label>
+                </div>
+                <button class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 10px;">Save Preferences</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

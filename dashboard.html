@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Bereavement Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .banner-urgent { background: linear-gradient(to right, #1a3b5c, #2b5c8f); color: white; padding: 1.5rem; border-radius: var(--border-radius); margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-hands-holding-circle fa-2x"></i>
+            <h2>Welfare Portal</h2>
+        </div>
+        <div class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item active"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="notice.html" class="nav-item"><i class="fa-solid fa-users"></i> Notices</a>
+            <a href="memorials.html" class="nav-item"><i class="fa-solid fa-dove"></i> Memorials</a>
+            <a href="contributions.html" class="nav-item"><i class="fa-solid fa-hand-holding-heart"></i> Contributions</a>
+            <a href="approvals.html" class="nav-item"><i class="fa-solid fa-check-to-slot"></i> Approvals <span class="badge" style="position:static; margin-left: auto;">3</span></a>
+            <a href="admin_users.html" class="nav-item"><i class="fa-solid fa-user-shield"></i> User Mgmt</a>
+            <a href="archive.html" class="nav-item"><i class="fa-solid fa-box-archive"></i> Archive</a>
+            <a href="settings.html" class="nav-item"><i class="fa-solid fa-gear"></i> Settings</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="topbar">
+            <button id="mobile-toggle" class="btn btn-outline" style="display: none;"><i class="fa-solid fa-bars"></i></button>
+            <div class="search-bar">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" placeholder="Search notices, employees...">
+            </div>
+            <div class="topbar-actions">
+                <a href="notifications.html" class="notification-bell">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="badge">2</span>
+                </a>
+                <a href="profile.html" class="user-profile">
+                    <div class="avatar">JD</div>
+                    <div>
+                        <div style="font-size: 0.9rem; font-weight: 600;">Jane Doe</div>
+                        <div style="font-size: 0.75rem; color: var(--text-secondary);">ICT Dept</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="banner-urgent">
+            <div>
+                <h3><i class="fa-solid fa-circle-info"></i> Upcoming Funeral Notice</h3>
+                <p style="margin-top: 5px; opacity: 0.9;">Funeral arrangements for the late father of Michael Smith (Finance) are scheduled for tomorrow, 10:00 AM.</p>
+            </div>
+            <a href="notice.html" class="btn btn-outline" style="color: white; border-color: white;">View Details</a>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-file-lines"></i></div>
+                <div>
+                    <h3 style="font-size: 1.5rem; margin: 0;">12</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem;">Active Notices</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                <div>
+                    <h3 style="font-size: 1.5rem; margin: 0;">2</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem;">Active Campaigns</p>
+                </div>
+            </div>
+            <div class="stat-card" style="background-color: var(--primary-light); cursor: pointer;">
+                <div class="stat-icon" style="background-color: var(--primary-color); color: white;"><i class="fa-solid fa-plus"></i></div>
+                <div>
+                    <h3 style="font-size: 1.1rem; margin: 0; color: var(--primary-dark);">Report Bereavement</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.85rem;">Submit a new notice</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Recent Notices (Company-Wide)</h3>
+                    <a href="notice.html" style="font-size: 0.85rem;">View All</a>
+                </div>
+                <div class="notice-list">
+                    <div class="notice-item">
+                        <div class="avatar" style="background-color: #6c757d;">MS</div>
+                        <div class="notice-info">
+                            <h4 style="margin: 0;">Michael Smith <span class="status status-approved">Approved</span></h4>
+                            <p style="font-size: 0.9rem; margin: 2px 0;">Loss of Father</p>
+                            <div class="notice-meta">
+                                <span><i class="fa-regular fa-building"></i> Finance Dept</span>
+                                <span><i class="fa-regular fa-calendar"></i> Posted 2 days ago</span>
+                            </div>
+                        </div>
+                        <a href="notice.html" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Read</a>
+                    </div>
+                    <div class="notice-item">
+                        <div class="avatar" style="background-color: #d4a373;">SJ</div>
+                        <div class="notice-info">
+                            <h4 style="margin: 0;">Sarah Jenkins <span class="status status-approved">Approved</span></h4>
+                            <p style="font-size: 0.9rem; margin: 2px 0;">Loss of Spouse</p>
+                            <div class="notice-meta">
+                                <span><i class="fa-regular fa-building"></i> HR Dept</span>
+                                <span><i class="fa-regular fa-calendar"></i> Posted 1 week ago</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-outline" style="padding: 0.4rem 0.8rem; font-size: 0.85rem;">Read</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3>My Department (ICT)</h3>
+                </div>
+                <div style="text-align: center; padding: 2rem 0; color: var(--text-secondary);">
+                    <i class="fa-solid fa-mug-hot" style="font-size: 2rem; margin-bottom: 1rem; color: #e0e0e0;"></i>
+                    <p>No recent bereavement notices in your department.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

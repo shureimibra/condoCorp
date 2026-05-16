@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Approvals - Bereavement Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .data-table { width: 100%; border-collapse: collapse; }
+        .data-table th, .data-table td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color); }
+        .data-table th { background-color: var(--background-color); font-weight: 600; color: var(--text-secondary); }
+    </style>
+</head>
+<body>
+    <nav class="sidebar">
+        <!-- Sidebar content -->
+        <div class="sidebar-header">
+            <i class="fa-solid fa-hands-holding-circle fa-2x"></i>
+            <h2>Welfare Portal</h2>
+        </div>
+        <div class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> Dashboard</a>
+            <a href="notice.html" class="nav-item"><i class="fa-solid fa-users"></i> Notices</a>
+            <a href="approvals.html" class="nav-item active"><i class="fa-solid fa-check-to-slot"></i> Approvals <span class="badge" style="position:static; margin-left: auto;">3</span></a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <h1 style="margin-bottom: 1.5rem;">HR / Admin Approvals</h1>
+        <p style="color: var(--text-secondary); margin-bottom: 2rem;">Review and manage bereavement notices currently in the <code>Pending Review</code> state.</p>
+
+        <div class="card" style="padding: 0; overflow: hidden;">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Employee</th>
+                        <th>Department</th>
+                        <th>Type of Loss</th>
+                        <th>Submitted</th>
+                        <th>Privacy</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>David Chen</strong></td>
+                        <td>Operations</td>
+                        <td>Loss of Sibling</td>
+                        <td>2 hours ago</td>
+                        <td><span class="status status-approved">Public</span></td>
+                        <td>
+                            <button class="btn btn-primary btn-approve" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;">Approve</button>
+                            <button class="btn btn-outline" style="padding: 0.3rem 0.6rem; font-size: 0.8rem; border-color: var(--danger-color); color: var(--danger-color);">Reject</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Linda Evans</strong></td>
+                        <td>Legal</td>
+                        <td>Loss of Parent</td>
+                        <td>5 hours ago</td>
+                        <td><span class="status status-urgent">Restricted</span></td>
+                        <td>
+                            <button class="btn btn-primary btn-approve" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;">Approve</button>
+                            <button class="btn btn-outline" style="padding: 0.3rem 0.6rem; font-size: 0.8rem; border-color: var(--danger-color); color: var(--danger-color);">Reject</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div style="background-color: #fff3cd; color: #856404; padding: 1rem; border-radius: var(--border-radius); display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span style="font-size: 0.9rem;"><strong>Enterprise Rule (BR-003):</strong> Upon clicking "Approve", notices enter a 1-hour grace period before internal publication.</span>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
